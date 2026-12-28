@@ -1,6 +1,6 @@
 # StashDB Sync
 
-[![CodeQL](https://github.com/evolite/StashDBSync/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/evolite/StashDBSync/actions/workflows/github-code-scanning/codeql) [![Dependabot enabled](https://img.shields.io/badge/Dependabot-enabled-brightgreen?logo=dependabot)](https://github.com/evolite/StashDBSync/security) [![License](https://img.shields.io/github/license/evolite/StashDBSync)](https://github.com/evolite/StashDBSync/blob/master/LICENSE)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/evolite/StashDBSync/badge)](https://scorecard.dev/viewer/?uri=github.com/evolite/StashDBSync)
 
 A Stash plugin that keeps your performer and studio favorites in sync with StashDB (and other stash-boxes). There’s some other plugin that does the same, but i don’t think they sync to other stashbox instances or fetch from stashbox instances.
 
