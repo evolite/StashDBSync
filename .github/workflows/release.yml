@@ -99,11 +99,11 @@ jobs:
         run: |
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --global user.name "github-actions[bot]"
-          git clone "https://surging9143:${CODEBERG_TOKEN}@codeberg.org/surging9143/pages.git" /tmp/pages
+          git clone "https://surging9143:${CODEBERG_TOKEN}@codeberg.org/surging9143/pages.git" "$RUNNER_TEMP/pages"
           export DATE=$(date +"%Y-%m-%d %H:%M:%S")
           export URL="https://github.com/evolite/StashDBSync/releases/download/${TAG}/stashDBSync.zip"
-          python3 .github/update_pages.py
-          cd /tmp/pages
+          PAGES_INDEX="$RUNNER_TEMP/pages/index.yml" python3 .github/update_pages.py
+          cd "$RUNNER_TEMP/pages"
           git add index.yml
           git diff --staged --quiet || git commit -m "Update stashDBSync to v${VERSION}"
           git push

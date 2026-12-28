@@ -6,7 +6,7 @@ hash_   = os.environ['HASH']
 date    = os.environ['DATE']
 url     = os.environ['URL']
 
-path = "/tmp/pages/index.yml"
+path = os.environ['PAGES_INDEX']
 with open(path) as f:
     content = f.read()
 
