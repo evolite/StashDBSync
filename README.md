@@ -1,6 +1,6 @@
 # StashDB Sync
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/evolite/StashDBSync/badge)](https://scorecard.dev/viewer/?uri=github.com/evolite/StashDBSync)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/evolite/StashDBSync/badge)](https://scorecard.dev/viewer/?uri=github.com/evolite/StashDBSync) [![Quality gate](https://sonar.slashdir.net/api/project_badges/measure?project=StashDBSync&metric=alert_status&token=sqb_241247354e90b274c668e6606a21a08be8534bf5)](https://sonar.slashdir.net/dashboard?id=StashDBSync) [![Security rating](https://sonar.slashdir.net/api/project_badges/measure?project=StashDBSync&metric=security_rating&token=sqb_241247354e90b274c668e6606a21a08be8534bf5)](https://sonar.slashdir.net/dashboard?id=StashDBSync)
 
 A Stash plugin that keeps your performer and studio favorites in sync with StashDB (and other stash-boxes). There’s some other plugin that does the same, but i don’t think they sync to other stashbox instances or fetch from stashbox instances.
 
